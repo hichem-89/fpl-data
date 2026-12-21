@@ -1,0 +1,63 @@
+{
+  "gw": 17,
+  "updated": "21/12/2026 23:50 (heure d'Alger)",
+  "sources": [
+    {"name": "Onside (équipe IA J17)", "url": "https://onsidearena.com/tips/best-fpl-team-2026-27"},
+    {"name": "FPL Copilot (Wildcard J17)", "url": "https://fplcopilot.com/blog/fpl-tips"},
+    {"name": "FPLdave (capitaines, cibles)", "url": "https://www.fpldave.com/gameweek/17"},
+    {"name": "BeatFPL (meilleurs scoreurs prévus)", "url": "https://www.beatfpl.com/guides/fpl-gw17-guide-26-27"},
+    {"name": "Fantasy Football Hub (guide J17)", "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"},
+    {"name": "Tendances officielles FPL (transferts)", "url": "https://fantasy.premierleague.com"}
+  ],
+  "players": [
+    {"name": "Haaland", "team": "MCI", "count": 4},
+    {"name": "Thiago", "team": "BRE", "count": 4},
+    {"name": "Wirtz", "team": "LIV", "count": 3},
+    {"name": "Groß", "team": "BHA", "count": 3},
+    {"name": "Gibbs-White", "team": "NFO", "count": 3},
+    {"name": "Calvert-Lewin", "team": "LEE", "count": 3},
+    {"name": "Gabriel", "team": "ARS", "count": 3},
+    {"name": "Barnes", "team": "NEW", "count": 3},
+    {"name": "B.Fernandes", "team": "MUN", "count": 2},
+    {"name": "De Cuyper", "team": "BHA", "count": 2},
+    {"name": "O.Dango", "team": "BRE", "count": 2},
+    {"name": "Muharemović", "team": "LEE", "count": 2},
+    {"name": "Branthwaite", "team": "EVE", "count": 2},
+    {"name": "Verbruggen", "team": "BHA", "count": 2},
+    {"name": "Silva", "team": "BOU", "count": 2},
+    {"name": "Hill", "team": "BOU", "count": 1},
+    {"name": "Rogers", "team": "CHE", "count": 1},
+    {"name": "Rice", "team": "ARS", "count": 1},
+    {"name": "Jacquet", "team": "", "count": 1},
+    {"name": "A.Becker", "team": "", "count": 1},
+    {"name": "Palmer", "team": "CHE", "count": 1},
+    {"name": "Gakpo", "team": "LIV", "count": 1},
+    {"name": "Havertz", "team": "ARS", "count": 1},
+    {"name": "Ødegaard", "team": "ARS", "count": 1},
+    {"name": "N.Jackson", "team": "AVL", "count": 1},
+    {"name": "Mbeumo", "team": "MUN", "count": 1},
+    {"name": "Barry", "team": "EVE", "count": 1},
+    {"name": "Dewsbury-Hall", "team": "EVE", "count": 1}
+  ],
+  "captain": {"name": "Haaland", "team": "MCI"},
+  "vice": {"name": "Wirtz", "team": "LIV"},
+  "transfers_in": [
+    {"name": "Calvert-Lewin", "team": "LEE"},
+    {"name": "Barnes", "team": "NEW"},
+    {"name": "O.Dango", "team": "BRE"}
+  ],
+  "transfers_out": [
+    {"name": "Isak", "team": "LIV"},
+    {"name": "N.Jackson", "team": "AVL"}
+  ],
+  "differentials": [
+    {"name": "Dewsbury-Hall", "team": "EVE"},
+    {"name": "Branthwaite", "team": "EVE"},
+    {"name": "Thiago", "team": "BRE"}
+  ],
+  "notes": [
+    "Haaland reste le capitaine de la majorité (environ 79 % de possession) ; Bruno Fernandes, à domicile contre Forest, est l'alternative pour prendre un risque.",
+    "Gibbs-White joue 90 minutes chaque match : un atout précieux pendant l'enchaînement des fêtes.",
+    "Chips : avis partagés entre Wildcard en J17 puis Bench Boost en J18, ou aucun chip en J17 et Free Hit en J18. Les chips de la 1re moitié expirent après la J19."
+  ]
+}
