@@ -1,63 +1,341 @@
 {
   "gw": 17,
-  "updated": "21/12/2026 23:50 (heure d'Alger)",
+  "updated": "24/12/2026 10:17 (heure d'Alger)",
   "sources": [
-    {"name": "Onside (équipe IA J17)", "url": "https://onsidearena.com/tips/best-fpl-team-2026-27"},
-    {"name": "FPL Copilot (Wildcard J17)", "url": "https://fplcopilot.com/blog/fpl-tips"},
-    {"name": "FPLdave (capitaines, cibles)", "url": "https://www.fpldave.com/gameweek/17"},
-    {"name": "BeatFPL (meilleurs scoreurs prévus)", "url": "https://www.beatfpl.com/guides/fpl-gw17-guide-26-27"},
-    {"name": "Fantasy Football Hub (guide J17)", "url": "https://www.fantasyfootballhub.co.uk/articles/fantasy-premier-league-ultimate-guide-fpl-tips"},
-    {"name": "Tendances officielles FPL (transferts)", "url": "https://fantasy.premierleague.com"}
+    {
+      "name": "Premier League – Scout Selection J17",
+      "url": "https://www.premierleague.com/en/news/4803735/scout-selection-best-fantasy-team-for-gameweek-17"
+    },
+    {
+      "name": "Premier League – Transfer radar J17",
+      "url": "https://www.premierleague.com/en/news/4803405"
+    },
+    {
+      "name": "Fantasy Football Scout – Early Scout Picks J17",
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/22/fpl-gameweek-17-early-scout-picks-three-double-ups"
+    },
+    {
+      "name": "Fantasy Football Scout – Buy/keep/sell J17",
+      "url": "https://fantasyfootballscout.co.uk/2026/12/22/pedro-alysson-evanilson-calafiori-buy-keep-or-sell-in-gameweek-17"
+    },
+    {
+      "name": "Fantasy Football Hub – Capitaine J17",
+      "url": "https://www.fantasyfootballhub.co.uk/articles/fpl-captain-gameweek-17-article-26-27"
+    },
+    {
+      "name": "AllAboutFPL – Transferts J17",
+      "url": "https://allaboutfpl.com/2026/12/fpl-gameweek-17-transfer-tips-players-to-buy-avoid-sell-hold/"
+    },
+    {
+      "name": "Rotowire – Classement J17",
+      "url": "https://www.rotowire.com/soccer/article/fpl-gameweek-17-rankings-best-players-captain-picks-gw17-152870"
+    },
+    {
+      "name": "thefalse9 – Capitaines J17",
+      "url": "https://thefalse9.com/2026/12/fpl-gw17-captain-picks.html"
+    },
+    {
+      "name": "FPLdave – J17",
+      "url": "https://www.fpldave.com/gameweek/17"
+    },
+    {
+      "name": "FPL Copilot – Conseils J17",
+      "url": "https://fplcopilot.com/blog/fpl-tips"
+    },
+    {
+      "name": "Onside – Équipe IA J17",
+      "url": "https://onsidearena.com/tips/best-fpl-team-2026-27"
+    },
+    {
+      "name": "myFPL – Transferts officiels J17",
+      "url": "https://myfpl.co/gw/2026-27/17"
+    },
+    {
+      "name": "Fantasy Football Fix – Template top 1k J17",
+      "url": "https://www.fantasyfootballfix.com/blog-index/fpl-gameweek-17-top-1k-template-team-2026-27/"
+    },
+    {
+      "name": "OneFPL – Stratégie chips J16-19",
+      "url": "https://onefpl.com/blog/fpl-first-half-chip-strategy-2026-27"
+    },
+    {
+      "name": "Yahoo Sports – Maresca sur Haaland",
+      "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-erling-haaland-selection-221027527.html"
+    }
   ],
   "players": [
-    {"name": "Haaland", "team": "MCI", "count": 4},
-    {"name": "Thiago", "team": "BRE", "count": 4},
-    {"name": "Wirtz", "team": "LIV", "count": 3},
-    {"name": "Groß", "team": "BHA", "count": 3},
-    {"name": "Gibbs-White", "team": "NFO", "count": 3},
-    {"name": "Calvert-Lewin", "team": "LEE", "count": 3},
-    {"name": "Gabriel", "team": "ARS", "count": 3},
-    {"name": "Barnes", "team": "NEW", "count": 3},
-    {"name": "B.Fernandes", "team": "MUN", "count": 2},
-    {"name": "De Cuyper", "team": "BHA", "count": 2},
-    {"name": "O.Dango", "team": "BRE", "count": 2},
-    {"name": "Muharemović", "team": "LEE", "count": 2},
-    {"name": "Branthwaite", "team": "EVE", "count": 2},
-    {"name": "Verbruggen", "team": "BHA", "count": 2},
-    {"name": "Silva", "team": "BOU", "count": 2},
-    {"name": "Hill", "team": "BOU", "count": 1},
-    {"name": "Rogers", "team": "CHE", "count": 1},
-    {"name": "Rice", "team": "ARS", "count": 1},
-    {"name": "Jacquet", "team": "", "count": 1},
-    {"name": "A.Becker", "team": "", "count": 1},
-    {"name": "Palmer", "team": "CHE", "count": 1},
-    {"name": "Gakpo", "team": "LIV", "count": 1},
-    {"name": "Havertz", "team": "ARS", "count": 1},
-    {"name": "Ødegaard", "team": "ARS", "count": 1},
-    {"name": "N.Jackson", "team": "AVL", "count": 1},
-    {"name": "Mbeumo", "team": "MUN", "count": 1},
-    {"name": "Barry", "team": "EVE", "count": 1},
-    {"name": "Dewsbury-Hall", "team": "EVE", "count": 1}
+    {
+      "name": "Haaland",
+      "team": "MCI",
+      "count": 8
+    },
+    {
+      "name": "Thiago",
+      "team": "BRE",
+      "count": 8
+    },
+    {
+      "name": "Wirtz",
+      "team": "LIV",
+      "count": 7
+    },
+    {
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "count": 6
+    },
+    {
+      "name": "João Pedro",
+      "team": "CHE",
+      "count": 5
+    },
+    {
+      "name": "De Cuyper",
+      "team": "BHA",
+      "count": 4
+    },
+    {
+      "name": "O.Dango",
+      "team": "BRE",
+      "count": 4
+    },
+    {
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "count": 4
+    },
+    {
+      "name": "Groß",
+      "team": "BHA",
+      "count": 3
+    },
+    {
+      "name": "Rogers",
+      "team": "CHE",
+      "count": 3
+    },
+    {
+      "name": "Branthwaite",
+      "team": "EVE",
+      "count": 3
+    },
+    {
+      "name": "Jacquet",
+      "team": "LIV",
+      "count": 2
+    },
+    {
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "count": 2
+    },
+    {
+      "name": "Raya",
+      "team": "ARS",
+      "count": 2
+    },
+    {
+      "name": "Barry",
+      "team": "EVE",
+      "count": 2
+    },
+    {
+      "name": "Rice",
+      "team": "ARS",
+      "count": 2
+    },
+    {
+      "name": "Gomez",
+      "team": "BHA",
+      "count": 2
+    },
+    {
+      "name": "Palmer",
+      "team": "CHE",
+      "count": 2
+    },
+    {
+      "name": "Neto",
+      "team": "CHE",
+      "count": 2
+    },
+    {
+      "name": "Gakpo",
+      "team": "LIV",
+      "count": 2
+    },
+    {
+      "name": "Alysson",
+      "team": "AVL",
+      "count": 2
+    },
+    {
+      "name": "Barnes",
+      "team": "NEW",
+      "count": 2
+    },
+    {
+      "name": "Isak",
+      "team": "LIV",
+      "count": 1
+    },
+    {
+      "name": "Valdimarsson",
+      "team": "BRE",
+      "count": 1
+    },
+    {
+      "name": "Hume",
+      "team": "SUN",
+      "count": 1
+    },
+    {
+      "name": "Ajer",
+      "team": "BRE",
+      "count": 1
+    },
+    {
+      "name": "Dubravka",
+      "team": "TOT",
+      "count": 1
+    },
+    {
+      "name": "Boscagli",
+      "team": "BHA",
+      "count": 1
+    },
+    {
+      "name": "Maatsen",
+      "team": "AVL",
+      "count": 1
+    },
+    {
+      "name": "Rudoni",
+      "team": "COV",
+      "count": 1
+    },
+    {
+      "name": "Cunha",
+      "team": "MUN",
+      "count": 1
+    },
+    {
+      "name": "Tarkowski",
+      "team": "EVE",
+      "count": 1
+    },
+    {
+      "name": "Havertz",
+      "team": "ARS",
+      "count": 1
+    },
+    {
+      "name": "Gabriel",
+      "team": "ARS",
+      "count": 1
+    },
+    {
+      "name": "Manzambi",
+      "team": "AVL",
+      "count": 1
+    },
+    {
+      "name": "Verbruggen",
+      "team": "BHA",
+      "count": 1
+    },
+    {
+      "name": "Lewis-Potter",
+      "team": "BRE",
+      "count": 1
+    },
+    {
+      "name": "Caicedo",
+      "team": "CHE",
+      "count": 1
+    },
+    {
+      "name": "Dewsbury-Hall",
+      "team": "EVE",
+      "count": 1
+    },
+    {
+      "name": "Hill",
+      "team": "BOU",
+      "count": 1
+    },
+    {
+      "name": "Silva",
+      "team": "BOU",
+      "count": 1
+    },
+    {
+      "name": "Muharemović",
+      "team": "LEE",
+      "count": 1
+    }
   ],
-  "captain": {"name": "Haaland", "team": "MCI"},
-  "vice": {"name": "Wirtz", "team": "LIV"},
+  "captain": {
+    "name": "Haaland",
+    "team": "MCI"
+  },
+  "vice": {
+    "name": "B.Fernandes",
+    "team": "MUN"
+  },
   "transfers_in": [
-    {"name": "Calvert-Lewin", "team": "LEE"},
-    {"name": "Barnes", "team": "NEW"},
-    {"name": "O.Dango", "team": "BRE"}
+    {
+      "name": "Thiago",
+      "team": "BRE"
+    },
+    {
+      "name": "João Pedro",
+      "team": "CHE"
+    },
+    {
+      "name": "Calvert-Lewin",
+      "team": "LEE"
+    },
+    {
+      "name": "O.Dango",
+      "team": "BRE"
+    }
   ],
   "transfers_out": [
-    {"name": "Isak", "team": "LIV"},
-    {"name": "N.Jackson", "team": "AVL"}
+    {
+      "name": "Evanilson",
+      "team": "BOU"
+    },
+    {
+      "name": "Tavernier",
+      "team": "BOU"
+    },
+    {
+      "name": "Isak",
+      "team": "LIV"
+    },
+    {
+      "name": "Calafiori",
+      "team": "ARS"
+    }
   ],
   "differentials": [
-    {"name": "Dewsbury-Hall", "team": "EVE"},
-    {"name": "Branthwaite", "team": "EVE"},
-    {"name": "Thiago", "team": "BRE"}
+    {
+      "name": "O.Dango",
+      "team": "BRE"
+    },
+    {
+      "name": "Gomez",
+      "team": "BHA"
+    },
+    {
+      "name": "Alysson",
+      "team": "AVL"
+    }
   ],
   "notes": [
-    "Haaland reste le capitaine de la majorité (environ 79 % de possession) ; Bruno Fernandes, à domicile contre Forest, est l'alternative pour prendre un risque.",
-    "Gibbs-White joue 90 minutes chaque match : un atout précieux pendant l'enchaînement des fêtes.",
-    "Chips : avis partagés entre Wildcard en J17 puis Bench Boost en J18, ou aucun chip en J17 et Free Hit en J18. Les chips de la 1re moitié expirent après la J19."
+    "Haaland reste le capitaine majoritaire, mais Maresca évoque une rotation : choisis un vice-capitaine solide (Fernandes ou Wirtz).",
+    "Brentford (IPS, COV, CRY) est la cible de la période : Thiago et O.Dango reviennent dans beaucoup d'équipes d'experts.",
+    "Les chips de la 1re moitié expirent après la J19 : planifie-les maintenant (par ex. Wildcard J17, Triple Captain J18, Free Hit J19)."
   ]
 }
